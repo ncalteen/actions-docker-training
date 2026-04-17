@@ -20,7 +20,7 @@ jobs:
     steps:
       # Checkout the codebase
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
 
       # Update the .gemspec file with the Gem name and version
       - name: Update .gemspec
