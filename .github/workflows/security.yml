@@ -19,7 +19,7 @@ jobs:
     steps:
       # Checkout the codebase
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v6
         with:
           # Full git history is needed to get a
           # proper list of changed files
