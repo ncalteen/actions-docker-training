@@ -26,7 +26,7 @@ jobs:
 
       # Create an issue
       - name: Create Issue
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         id: create-issue
         with:
           github-token: ${{secrets.GITHUB_TOKEN}}
@@ -43,7 +43,7 @@ jobs:
       # Update the issue
       # Uses the issue number from the previous step
       - name: Update Issue
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           github-token: ${{secrets.GITHUB_TOKEN}}
           script: |

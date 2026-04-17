@@ -45,7 +45,7 @@ jobs:
       # Create an issue with build info
       - name: Create Issue
         id: create-issue
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         with:
           github-token: ${{secrets.GITHUB_TOKEN}}
           script: |
@@ -83,7 +83,7 @@ jobs:
 
       # Update issue status (success)
       - name: Update issue success
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         if: success()
         with:
           github-token: ${{secrets.GITHUB_TOKEN}}
@@ -98,7 +98,7 @@ jobs:
 
       # Update issue status (failure)
       - name: Update issue failure
-        uses: actions/github-script@v6
+        uses: actions/github-script@v9
         if: failure()
         with:
           github-token: ${{secrets.GITHUB_TOKEN}}
