@@ -80,7 +80,7 @@ jobs:
 
       # Download the artifact
       - name: Download artifact
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v8
         with:
           name: myimage
           path: /tmp
